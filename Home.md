@@ -12,5 +12,5 @@ We currently support 3 robots:
 They can communicate with any device (PC, Android, etc.) with this library.
 
 ## For Contributors
-- How to write Javadocs
+- [How to write Javadocs](https://github.com/PileProject/drivecommand/wiki/How-to-write-Javadocs)
 - Under construction...
